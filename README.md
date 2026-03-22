@@ -1,2 +1,1 @@
-# resume-analyzer
-small project to analaysis the resume  and fetch the  required skills for the particular job and i integrated the api for the better results , provide the required certificates , and interview QA for practice.  provide the ATS score of the resume . and  show the skills that required for the job but  dont match with the resume .
+A small project to analyze resumes and extract the required skills for specific job roles. It integrates APIs to deliver more accurate and enhanced results. The system provides ATS scoring for resumes, identifies missing skills that do not match job requirements, and suggests improvements. Additionally, it offers relevant certifications and interview Q&A for practice to help users improve their chances of selection.
